@@ -1,0 +1,6 @@
+# Production environment
+
+server:
+  error:
+  include-message: never
+  include-binding-errors: never
