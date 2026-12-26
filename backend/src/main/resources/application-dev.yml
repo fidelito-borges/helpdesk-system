@@ -4,3 +4,17 @@ server:
   error:
   include-message: always
   include-binding-errors: always
+
+management:
+  endpoint:
+    health:
+      group:
+        custom:
+          include: diskSpace,ping
+          show-components: always
+          show-details: always
+  endpoints:
+    web:
+      cors:
+        allowed-origins: http://localhost:5173
+        allowed-methods: GET
