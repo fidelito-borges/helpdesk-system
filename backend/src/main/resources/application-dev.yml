@@ -18,3 +18,16 @@ management:
       cors:
         allowed-origins: http://localhost:5173
         allowed-methods: GET
+
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/helpdesk_system}
+    username: ${DB_USERNAME:helpdesk_user}
+    password: ${DB_PASSWORD:helpdesk_strong_password}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
